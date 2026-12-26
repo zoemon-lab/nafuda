@@ -1,0 +1,27 @@
+{
+  "name": "ナフダ｜名札・机上札・ロッカーラベルの印刷",
+  "short_name": "ナフダ",
+  "description": "名簿を1回貼りつけると、名札、三角に折る机上札、ロッカー・くつ箱・かさ立てのラベル、フック用の小さな札を全員分まとめて印刷。大きさはmmで変えられ、ふりがな、番号、学級、色、マーク（動物や花）もつけられます。長い名前は自動で字を小さく。市販",
+  "id": "/nafuda/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#c026d3",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
